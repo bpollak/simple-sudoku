@@ -97,6 +97,15 @@ footer p{font-size:.875rem;margin-top:6px}
 .back{gap:10px;width:fit-content;text-decoration:none}
 .back svg{transform:rotate(180deg)}
 .reading footer{background:var(--tint)}
+.watch{display:inline-flex;gap:9px;align-items:center;font-weight:600;margin-top:16px}
+#how-to-play{display:grid;grid-template-columns:1fr min(43%,36svh);gap:7%;align-items:center;margin-top:38px;padding-block:32px;border-block:1px solid var(--line);scroll-margin-top:18px}
+#how-to-play h2{margin-top:0}
+#how-to-play video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:16px;background:var(--title);box-shadow:0 4px 18px var(--line)}
+@media(max-width:690px){
+  #how-to-play{grid-template-columns:1fr;gap:24px;padding-block:26px}
+  #how-to-play video{max-width:min(335px,39svh);justify-self:center}
+  #how-to-play p{margin-bottom:8px}
+}
 details{border-bottom:1px solid var(--line)}
 summary{color:var(--title);font-weight:600;cursor:pointer;padding:18px 0}
 details+p{padding-top:32px}
