@@ -83,7 +83,10 @@ h3{font-size:1.22rem;letter-spacing:-.02em;font-weight:680;color:var(--title);ma
 footer .row{padding-block:50px}
 footer .logo{font-size:1.26rem}
 footer .logo img{width:35px;height:35px}
-footer p{font-size:.875rem;margin-top:14px}
+footer p{font-size:.875rem;margin-top:6px}
+.dedication{font:italic 450 1rem/1.5 Piazzolla,Georgia,serif;color:var(--title);margin-top:16px;text-wrap:balance}
+.dedication svg{display:inline-block;vertical-align:middle;margin-left:.4em;color:#b14f42}
+[data-theme=midnight] .dedication svg{color:#ffa78e}
 .doc{width:min(695px,86%);margin:64px auto 112px}
 .doc h1{font-size:clamp(2.8rem,6vw,4.5rem);margin:32px 0 24px}
 .doc h2{font-size:clamp(1.6rem,3vw,2.1rem);letter-spacing:-.035em;margin:42px 0 18px}
