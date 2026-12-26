@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <title>Ad-free Sudoku for iPhone · Simple Sudoku: Quiet Nine</title>
-<meta name="description" content="Play 10,000 offline puzzles with daily games, step-by-step hints and three themes. Free for iPhone, with no ads, subscriptions or sign-in.">
+<meta name="description" content="Play 10,000 offline puzzles with daily games and three themes. See how AI Coach explains a move in the free iPhone app’s private beta.">
 <link rel="canonical" href="https://simplesudokuapp.com/">
 <meta property="og:title" content="Ad-free Sudoku for iPhone · Simple Sudoku: Quiet Nine">
-<meta property="og:description" content="Play 10,000 offline puzzles with daily games, step-by-step hints and three themes. Free for iPhone, with no ads, subscriptions or sign-in.">
+<meta property="og:description" content="Play 10,000 offline puzzles with daily games and three themes. See how AI Coach explains a move in the free iPhone app’s private beta.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://simplesudokuapp.com/assets/share.png">
 <meta property="og:image:alt" content="Simple Sudoku for iPhone with a mountain lake behind the board">
@@ -21,7 +21,7 @@
 <body class="home">
 <a href="#main" class="skip">Skip to content</a>
 <header class="wrap"><div class="row"><a class="logo" href="./"><img src="./assets/icon.png" width="44" height="44" alt="">Simple Sudoku</a>
-<nav aria-label="Main"><a href="./#features">Features</a><a href="./support/">Support</a><a href="./privacy/">Privacy</a></nav></div></header>
+<nav aria-label="Main"><a href="./#features">Features</a><a href="./#coach">AI Coach</a><a href="./support/">Support</a><a href="./privacy/">Privacy</a></nav></div></header>
 
 <main id="main">
 <section class="hero" aria-labelledby="headline">
@@ -34,8 +34,8 @@
 <div class="pitch">
 <p class="eyebrow"><svg aria-hidden="true" width="15" height="21" viewBox="0 0 16 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="1.75" y="1.5" width="12.5" height="19" rx="2.7"/><path d="M6 4h4M7 18h2"/></svg>Free for iPhone</p>
 <h1 id="headline">Sudoku,<br><em>without ads.</em></h1>
-<p class="intro">Play 10,000 puzzles offline, from Easy to Expert. Get a hint when you need one and pick up right where you left off.</p>
-<a class="action explore" href="#features">Explore features <svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></a>
+<p class="intro">Play 10,000 puzzles offline, from Easy to Expert. Get a nudge from AI Coach when you’re stuck.</p>
+<a class="action explore" href="#coach">See AI Coach <svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></a>
 <p class="status">In private beta <span aria-hidden="true">·</span> iOS 17 or later</p>
 </div>
 <div class="preview">
@@ -48,12 +48,42 @@
 </div>
 </div>
 </section>
+<section id="coach" class="wrap coach" aria-labelledby="coach-heading">
+<p class="eyebrow">Version 1.1 · Private beta</p>
+<h2 id="coach-heading">Meet <em>AI Coach.</em></h2>
+<p class="lead">Does a 6 or an 8 go in row 2, column 7? Select that square and tap <strong>Coach</strong> to work it out, one clue at a time.</p>
+<ol class="lesson">
+<li>
+<a class="coach-shot stage" data-title="Give me a nudge" href="assets/CoachNudge.png" aria-label="Enlarge screenshot. Give me a nudge">
+<div class="phone"><img loading="lazy" src="assets/CoachNudge.png" alt="Paper theme. Dashed outlines mark the two empty squares in row 2. Coach asks which two are missing." width="1206" height="2622"></div><span><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg></span></a>
+<h3>Give me a nudge</h3>
+<p>Choose <strong>Give me a nudge</strong>. Coach highlights two spaces in row 2. Read across the row. The only digits missing are 6 and 8.</p>
+</li>
+<li>
+<a class="coach-shot stage" data-title="Can 6 go here?" href="assets/CoachResponse.png" aria-label="Enlarge screenshot. Can 6 go here?">
+<div class="phone"><img loading="lazy" src="assets/CoachResponse.png" alt="Midnight theme. Coach circles the 6 in row 6, directly below the selected square in column 7." width="1206" height="2622"></div><span><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg></span></a>
+<h3>“Can 6 go here?”</h3>
+<p>Go back to the Coach menu and tap <strong>Ask Coach</strong>. Ask about the 6. Coach circles a 6 farther down column 7, so the square must be 8.</p>
+</li>
+<li>
+<a class="coach-shot stage" data-title="Check my notes" href="assets/CoachNotes.png" aria-label="Enlarge screenshot. Check my notes">
+<div class="phone"><img loading="lazy" src="assets/CoachNotes.png" alt="Sage theme. Coach flags the penciled 6 in row 2, column 7 and offers to remove just that note." width="1206" height="2622"></div><span><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg></span></a>
+<h3>Check my notes</h3>
+<p>From the Coach menu, choose <strong>Check my notes</strong>. Tap <strong>Remove the 6 note</strong>. If Notes is on, turn it off, then tap 8 to fill the square.</p>
+</li>
+</ol>
+<div class="coach-foot">
+<a class="coach-shot" data-title="See the Coach menu" href="assets/CoachMenu.png">See the Coach menu</a>
+<p>Coach works offline. On supported iPhones, Apple Intelligence helps interpret typed questions. The game checks each move against the puzzle. Your questions stay on your iPhone.</p>
+</div>
+</section>
+<dialog id="viewer" aria-labelledby="shot-title">
+<div class="viewer-bar"><strong id="shot-title"></strong><button type="button" aria-label="Close screenshot" autofocus>×</button></div>
+<img alt="" width="1206" height="2622">
+</dialog>
 <section id="features" class="wrap details" aria-labelledby="features-heading">
-<div class="sample"><div class="phone"><img loading="lazy" src="assets/Explanation.png" alt="An example hint highlights row six and explains why only 2 fits in column three." width="1206" height="2622"></div></div>
 <div class="about">
-<p class="eyebrow">Inside the game</p>
-<h2 id="features-heading">A little help,<br><em>when you want it.</em></h2>
-<p>Tap Hint for a nudge. Choose <strong>Show the logic</strong> to see why a number fits. Fill it in yourself or let the app place it.</p>
+<h2 id="features-heading">Play at <em>your pace.</em></h2>
 <a class="watch" href="support/#how-to-play"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 7.5v9l7-4.5z" fill="currentColor"/></svg>Watch how to play (1:31)</a>
 <ul>
 <li><h3>Try a different move</h3><p>Save a checkpoint, explore an idea and restore the board if you change your mind. Undo brings your pencil notes back, too.</p></li>

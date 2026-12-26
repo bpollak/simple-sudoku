@@ -67,14 +67,37 @@ h1{font-size:clamp(3.85rem,7.45vw,6.3rem);margin:22px 0 25px;line-height:1}
 .themes span{width:15px;height:15px;border:1px solid #a6a7a6;border-radius:100%;background:#fcf0d3}
 button[data-name=Sage] span{background:#93b79a}
 button[data-name=Midnight] span{background:#1c3550}
-.details{display:grid;grid-template-columns:43% 1fr;align-items:center;gap:7%;padding-block:110px}
-.sample{background:var(--tint);padding:60px 0;display:grid;place-items:center;border-radius:240px 240px 24px 24px}
-.sample .phone{width:min(68%,274px)}
 h2{font-size:clamp(2.25rem,4.2vw,3.7rem);margin-bottom:22px}
-.about .eyebrow{margin-bottom:20px}
-.about ul{list-style:none;padding:0;margin-top:32px}
-.about li{padding:20px 0;border-top:1px solid var(--line)}
-.about li:last-child{padding-bottom:0}
+.coach,.details{padding-block:clamp(54px,6vw,88px)}
+.coach>.eyebrow{justify-content:center;margin-bottom:12px}
+.coach h2,.lead{text-align:center}
+.coach h2{margin-bottom:16px}
+.lead{margin-inline:auto;font-size:1.25rem;max-width:54ch;text-wrap:pretty}
+.lesson,.about ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4.5vw,68px);list-style:none;padding:0}
+.lesson{counter-reset:example;margin:48px 0 0}
+.lesson li{counter-increment:example}
+.lesson h3{display:flex;align-items:center;gap:12px;margin:31px 0 10px;font:600 clamp(1.2rem,1.75vw,1.48rem)/1.25 Piazzolla,Georgia,serif}
+.lesson h3:before{content:counter(example);display:grid;place-items:center;flex:none;width:1.75em;height:1.75em;border-radius:50%;font:600 1.08rem/1 Rosario,system-ui,sans-serif;background:var(--tint);color:var(--accent)}
+.stage{display:grid;place-items:center;position:relative;padding:24px 0 32px;cursor:zoom-in;border-radius:20px;isolation:isolate}
+.stage:before{content:"";position:absolute;inset:13% 0 0;border-radius:220px 220px 18px 18px;z-index:-1;background:linear-gradient(#f7deb5,#f2e7d3)}
+.lesson li:nth-child(2) .stage:before{background:linear-gradient(#91a9c3,#ccd8e5)}
+.lesson li:nth-child(3) .stage:before{background:linear-gradient(#bbd4bf,#e1e9d9)}
+[data-theme=midnight] .stage:before{opacity:.55}
+.stage .phone{width:min(76%,250px);padding:6px;box-shadow:0 0 0 1px #5c6367,0 0 0 3px #b5b4af,0 0 0 4px #57595b,0 18px 26px -12px #10253488}
+.stage span{display:grid;place-items:center;position:absolute;bottom:12px;right:12px;border-radius:50%;width:42px;height:42px;background:var(--sky);color:var(--title);box-shadow:0 2px 14px #13273e26}
+.stage:is(:focus-visible,:hover) span{background:var(--title);color:var(--sky)}
+.coach-foot{border-top:1px solid var(--line);margin-top:42px;padding-top:28px;display:flex;align-items:center;gap:6%}
+.coach-foot a{flex:none;font-weight:650}
+.coach-foot p{font-size:1.05rem;line-height:1.55}
+#viewer{background:var(--sky);color:var(--title);border:0;padding:0 12px 12px;border-radius:20px;max-width:96vw;max-height:98dvh}
+#viewer::backdrop{background:rgb(8 19 31 / .8)}
+body:has(#viewer[open]){overflow:hidden}
+.viewer-bar{position:sticky;top:0;background:var(--sky);display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:54px;padding-left:6px}
+.viewer-bar button{cursor:pointer;width:44px;height:44px;font:400 1.7rem/1 Rosario,system-ui,sans-serif;color:var(--title);background:none;border:none;outline-offset:-3px;border-radius:50%}
+#viewer img{display:block;width:min(calc(96vw - 24px), clamp(380px,42dvh,460px));margin:auto;height:auto;border-radius:14px}
+.details{border-top:1px solid var(--line)}
+.about ul{margin-top:32px}
+.about h2{margin-bottom:0}
 h3{font-size:1.22rem;letter-spacing:-.02em;font-weight:680;color:var(--title);margin-bottom:4px}
 .about li p,.info p{font-size:1.1rem}
 .info{background:var(--tint);padding-block:66px}
@@ -115,7 +138,8 @@ details+p{padding-top:32px}
   .status{display:block;margin:14px 0 0 4px}
   .spread{grid-template-columns:54% 46%;min-height:660px}
   .intro{max-width:350px}
-  .details{gap:6%;grid-template-columns:41% 1fr;padding-block:80px}
+  .lesson,.about ul{gap:24px}
+  .stage span{right:4px;bottom:7px}
   .birds{left:51%}
   .disc{left:50%}
   .themes button{padding-inline:11px}
@@ -145,9 +169,14 @@ details+p{padding-top:32px}
   .disc{left:13%;bottom:24%;width:min(20vw,98px)}
   .birds{bottom:43%;left:4%;width:15%}
   [data-theme=midnight] .disc{left:9%;width:13vw;box-shadow:inset 3vw -1vw var(--light)}
-  .details{display:flex;gap:44px;flex-direction:column-reverse;padding-block:60px}
-  .sample{width:100%;max-width:420px;padding:36px 0}
-  .sample .phone{width:min(66%,245px)}
+  .lesson,.about ul{grid-template-columns:1fr;max-width:440px;margin-inline:auto}
+  .lesson{margin-top:20px;gap:26px}
+  .lesson h3{margin-top:22px;font-size:1.38rem}
+  .lead{font-size:1.13rem;max-width:410px}
+  .stage{padding-block:22px 28px;max-width:360px;width:100%;margin:auto}
+  .stage span{right:11px;bottom:12px}
+  .coach-foot{flex-direction:column;gap:16px;max-width:440px;margin-inline:auto}
+  .about{max-width:440px;margin:auto}
   .info{padding-block:42px}
   .info .row,footer .row{align-items:start;flex-direction:column;gap:24px}
   footer .row{padding-block:38px}
@@ -155,7 +184,8 @@ details+p{padding-top:32px}
   .doc{margin:38px auto 64px;font-size:1.05rem}
   .doc .lede{font-size:1.16rem}
 }
-@media(max-width:540px){header nav a:first-child{display:none}}
+@media(max-width:590px){header nav a:first-child{display:none}}
+@media(max-width:450px){header nav a:last-child{display:none}}
 @media(max-width:385px){
   .logo{font-size:1.09rem;gap:6px}
   .logo img{width:29px;height:29px}
