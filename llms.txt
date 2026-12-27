@@ -1,0 +1,18 @@
+# Simple Sudoku: Quiet Nine
+
+> Play 10,000 Sudoku puzzles offline on iPhone, from Easy to Expert. Free on the U.S. App Store with daily puzzles, hints and no ads or subscriptions.
+
+Version 1.0.0 is available for iPhones running iOS 17 or later. No account or in-app purchases are required. Games and pencil notes stay on the device. The developer is Brett Pollak.
+
+## Public app
+
+- [Download on the U.S. App Store](https://apps.apple.com/us/app/simple-sudoku-quiet-nine/id6852170523?uo=4)
+- [Features](https://simplesudokuapp.com/#features) include daily puzzles, hints, checkpoints, saved games and three themes.
+- [How to play](https://simplesudokuapp.com/support/#how-to-play) includes a 91-second video with English captions.
+- [Support and common questions](https://simplesudokuapp.com/support/)
+- [Privacy policy](https://simplesudokuapp.com/privacy/)
+- [Terms of service](https://simplesudokuapp.com/terms/)
+
+## Private beta
+
+- [AI Coach preview](https://simplesudokuapp.com/#coach) shows version 1.1. AI Coach is not included in the public 1.0.0 release.

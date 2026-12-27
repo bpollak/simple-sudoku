@@ -51,9 +51,13 @@ h1{font-size:clamp(3.85rem,7.45vw,6.3rem);margin:22px 0 25px;line-height:1}
 .intro{font-size:clamp(1.18rem,1.7vw,1.32rem);max-width:435px;line-height:1.55;letter-spacing:0}
 .action{display:inline-flex;gap:17px;background:var(--title);color:var(--sky);font-size:1rem;font-weight:650;text-decoration:none;padding:15px 24px;border-radius:40px;transition:transform .18s,background .18s}
 .action:hover{transform:translateY(-2px);background:var(--accent);color:var(--inv)}
-.download{margin-top:32px;vertical-align:middle}
+.hero h1{margin-bottom:0}
+.pitch .dedication{font-size:clamp(1.15rem,1.75vw,1.4rem);margin:18px 0 22px;line-height:1.4}
+.pitch .dedication svg{width:.82em;height:.82em;vertical-align:baseline}
+.download{display:inline-block;margin-top:28px;vertical-align:middle;border-radius:10px}
+.download img{width:168px;height:auto}
 .explore{font-weight:650}
-.status{display:inline-block;vertical-align:middle;color:var(--body);font-size:.94rem;margin:32px 0 0 20px;font-weight:520}
+.status{display:inline-block;vertical-align:middle;color:var(--body);font-size:.94rem;margin:28px 0 0 20px;font-weight:520}
 .status span{margin:0 4px}
 .preview{display:grid;justify-items:center;gap:24px;position:relative}
 .phone{width:clamp(244px,min(24vw,32svh),314px);position:relative;padding:8px;border-radius:15.6%/7.45%;background:#0b0c0e;box-shadow:0 0 0 1px #55585d,0 0 0 3px #b5b4af,0 0 0 4px #57595b,0 36px 58px -14px #1a364659,0 12px 18px -10px #11263752}
@@ -104,6 +108,7 @@ h3{font-size:1.22rem;letter-spacing:-.02em;font-weight:680;color:var(--title);ma
 .info h2{margin-bottom:12px;font-size:clamp(2.2rem,3.4vw,3rem)}
 .info .action{flex:none}
 footer .row{padding-block:50px}
+footer .credit{max-width:64ch;line-height:1.45;margin-top:14px}
 footer .logo{font-size:1.26rem}
 footer .logo img{width:35px;height:35px}
 footer p{font-size:.875rem;margin-top:6px}
@@ -135,7 +140,7 @@ details+p{padding-top:32px}
 @media(max-width:1050px){
   .wrap{width:89%}
   .pitch{padding-left:0}
-  .status{display:block;margin:14px 0 0 4px}
+  .status{margin-left:15px;font-size:.9rem}
   .spread{grid-template-columns:54% 46%;min-height:660px}
   .intro{max-width:350px}
   .lesson,.about ul{gap:24px}
@@ -158,8 +163,10 @@ details+p{padding-top:32px}
   .pitch .eyebrow{justify-content:center}
   h1{font-size:clamp(3rem,13.6vw,5rem);margin:16px 0 18px}
   .intro{max-width:390px;font-size:1.1rem;margin:auto}
-  .download{margin-top:23px;padding:12px 20px;font-size:.94rem}
-  .status{margin:11px 0 0;font-size:.91rem}
+  .pitch .dedication{font-size:clamp(1rem,4.5vw,1.18rem);margin:14px auto 18px}
+  .download{margin-top:22px}
+  .download img{width:156px}
+  .status{display:block;margin:14px 0 0;font-size:.91rem}
   .preview{gap:22px}
   .phone{width:min(64vw,265px)}
   .themes{grid-row:1}
