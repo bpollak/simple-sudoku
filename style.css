@@ -141,6 +141,24 @@ footer p{font-size:.875rem;margin-top:6px}
   .tutorial-player{max-width:min(335px,39svh);justify-self:center}
   #how-to-play p{margin-bottom:8px}
 }
+.use-lesson{font:inherit;text-decoration:underline;text-underline-offset:.2em;color:var(--accent);background:none;border:0;padding:6px 0;cursor:pointer}
+.walkthrough{background:#192f45;color:#fff;border-radius:16px;box-shadow:0 4px 18px var(--line);font-size:1rem;line-height:1.25;min-width:0;width:100%;max-width:min(335px,43svh);scroll-margin-block:14px;justify-self:center}
+.walkthrough canvas{width:100%;height:auto;display:block;border-radius:16px 16px 0 0;background:var(--sky) url(assets/how-to-play.jpg) center/cover}
+.walkthrough .caption{min-height:3.1em;display:grid;place-items:center;text-align:center;padding:6px 10px 0;text-wrap:balance}
+.transport{display:flex;align-items:center;gap:6px;padding:2px 6px 5px;font-variant-numeric:tabular-nums;font-size:.9375rem}
+.transport button{cursor:pointer;font:inherit;font-weight:600;border:none;background:none;color:#ffdb9f;min-height:44px;min-width:48px;padding:0 3px}
+.transport input{min-width:0;flex:1;height:44px;margin:0;accent-color:#ffdb9f}
+.transport :focus-visible{outline:2px solid #ffdb9f;outline-offset:0}
+@media(max-height:560px) and (orientation:landscape){
+  #how-to-play{grid-template-columns:1fr;gap:20px}
+  .tutorial-player{max-width:50svh;justify-self:center}
+  .walkthrough:not([hidden]){display:grid;grid-template-columns:50svh 1fr;grid-template-rows:1fr 1fr;max-width:550px}
+  .walkthrough canvas{grid-row:span 2;border-radius:16px 0 0 16px}
+  .walkthrough .caption{align-self:end;padding:10px}
+  .transport{flex-wrap:wrap;align-self:start}
+  .transport input{flex-basis:100%;order:-1}
+  .elapsed{flex:1;text-align:center}
+}
 details{border-bottom:1px solid var(--line)}
 summary{color:var(--title);font-weight:600;cursor:pointer;padding:18px 0}
 details+p{padding-top:32px}
