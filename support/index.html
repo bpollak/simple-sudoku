@@ -56,7 +56,7 @@
       "duration": "PT1M31S",
       "uploadDate": "2026-12-25",
       "thumbnailUrl": "https://simplesudokuapp.com/assets/how-to-play.jpg",
-      "contentUrl": "https://simplesudokuapp.com/assets/how-to-play.mp4?rev=2",
+      "contentUrl": "https://simplesudokuapp.com/assets/how-to-play.mp4?rev=3",
       "about": {
         "@id": "https://simplesudokuapp.com/#app"
       }
@@ -65,7 +65,7 @@
 }</script>
 <link rel="icon" type="image/png" href="../assets/icon.png">
 <link rel="apple-touch-icon" href="../assets/icon.png">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?player=3">
 
 </head>
 <body class="reading">
@@ -80,11 +80,15 @@
 <div>
 <h2 id="tutorial-heading">How to play</h2>
 <p>Which square gets the 8? Learn to use Notes and Hint on an Easy puzzle. In the 1.1 beta, tap Coach and choose Give me a nudge for help.</p>
-<p class="small">1 min 31 sec · English captions<br><a href="../assets/how-to-play.mp4?rev=2">Open video directly</a></p>
+<p class="small">1 min 31 sec · English captions<br><a href="../assets/how-to-play-mobile.mp4">Open smaller video directly</a></p>
 </div>
-<video controls playsinline preload="metadata" src="../assets/how-to-play.mp4?rev=2" width="1080" height="1920" poster="../assets/how-to-play.jpg" aria-label="How to play Simple Sudoku">
+<div class="tutorial-player">
+<video controls playsinline preload="metadata" src="../assets/how-to-play.mp4?rev=3" width="1080" height="1920" poster="../assets/how-to-play.jpg" aria-label="How to play Simple Sudoku">
 <track kind="captions" src="../assets/how-to-play.vtt" srclang="en" label="English">
 </video>
+<button type="button" hidden><span>Play video</span></button>
+</div>
+<script defer src="../tutorial.js"></script>
 </section>
 <h2>Playing on iPhone</h2>
 <details><summary>Where can I get the app?</summary><p><a href="https://apps.apple.com/us/app/simple-sudoku-quiet-nine/id6852170523?uo=4">Download Simple Sudoku: Quiet Nine</a> for free on the U.S. App Store. Version 1.0.0 requires an iPhone with iOS 17 or later. AI Coach is available separately in the private 1.1 beta.</p></details>
